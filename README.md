@@ -11,18 +11,14 @@ with fixed hashes; binaries are not redistributed here.
 
 | Attribute | Version | Upstream |
 | --- | --- | --- |
-| `bili23-downloader` | 2.20.0 | [ScottSloan/Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) |
-| `feilian` | 3.2.16 | [FeiLian official download](https://www.volcengine.com/product/feilian/download) |
-| `micyou-cli` | 2.1.1 | [MicYou-Dev/MicYou](https://github.com/MicYou-Dev/MicYou) |
-| `nyxt4` | 4.0.0 | [atlas-engineer/nyxt](https://github.com/atlas-engineer/nyxt) |
-| `opentypeless` | 1.1.61 | [tover0314-w/opentypeless](https://github.com/tover0314-w/opentypeless) |
+| `bili23-downloader` | 2.22.1 | [ScottSloan/Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) |
+| `feilian` | 3.3.24 | [FeiLian official download](https://docs.volcengine.com/docs/feilian/download-client?lang=zh) |
+| `micyou-cli` | 2.2.3 | [MicYou-Dev/MicYou](https://github.com/MicYou-Dev/MicYou) |
+| `opentypeless` | 1.1.95 | [tover0314-w/opentypeless](https://github.com/tover0314-w/opentypeless) |
 | `psst-auth` | 0.2.0 (2026-06-22 snapshot) | [phisch/psst](https://github.com/phisch/psst) |
 | `shmooz` | 0.3.0 | [chmouel/shmooz](https://github.com/chmouel/shmooz) |
 
 All package outputs target `x86_64-linux`.
-
-Bili23 2.20.0 resets previously configured download naming rules; configure them
-again after upgrading.
 
 ## Use
 
@@ -78,12 +74,11 @@ To upgrade FeiLian, update the version, Linux AMD64 deb URL and download hash in
 
 ### MicYou CLI
 
-`micyou-cli` installs only the standalone command-line server from the upstream
-Linux release, with the ALSA configuration and runtime tools needed for PipeWire
-and Android USB connections. It does not install the GUI, TUI, desktop entries,
-GTK/WebKit or the unused ONNX Runtime library.
+`micyou-cli` installs the upstream command-line server, the ALSA configuration
+for PipeWire, and the tools for Android USB connections. The upstream Linux
+binary requires glibc 2.43 or later.
 
-Install the matching [Android APK](https://github.com/MicYou-Dev/MicYou/releases/download/v2.1.1/MicYou-Android-2.1.1.apk)
+Install the matching [Android APK](https://github.com/MicYou-Dev/MicYou/releases/download/v2.2.3/MicYou-Android-2.2.3.apk)
 on the phone, then use either transport:
 
 ```bash
@@ -92,9 +87,9 @@ micyou-cli serve --mode wifi
 ```
 
 USB requires a data cable, Android USB debugging and authorization of the host.
-Wi-Fi requires a reachable LAN address. The default native ports in 2.1.1 are
-TCP 8554 and UDP 8555; mDNS discovery uses UDP 5353. Open those ports in the host
-firewall when using Wi-Fi. Browser mode (`--mode web`) uses TCP 8443.
+With the default Wi-Fi settings, open TCP 8554 for control and UDP 8555 for
+audio. Allow UDP 5353 for mDNS discovery. Browser mode (`--mode web`) defaults
+to TCP 8443.
 
 The CLI creates `MicYouVirtualMic` in the current user's PipeWire session and
 temporarily selects it as the default input. Select it in the calling or recording

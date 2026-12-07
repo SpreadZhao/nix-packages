@@ -19,7 +19,7 @@ let
   };
   meta = {
     description = "FeiLian (SealSuite) enterprise network and endpoint security client";
-    homepage = "https://www.volcengine.com/product/feilian/download";
+    homepage = "https://docs.volcengine.com/docs/feilian/download-client?lang=zh";
     license = lib.licenses.unfree;
     mainProgram = pname;
     platforms = [ "x86_64-linux" ];

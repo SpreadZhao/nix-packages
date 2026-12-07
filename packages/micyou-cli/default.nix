@@ -14,12 +14,12 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "micyou-cli";
-  version = "2.1.1";
+  version = "2.2.3";
 
   # Upstream ships the standalone CLI in its desktop release archive.
   src = fetchurl {
     url = "https://github.com/MicYou-Dev/MicYou/releases/download/v${finalAttrs.version}/MicYou-Linux-${finalAttrs.version}.deb";
-    hash = "sha256-08BK6OC5e4JoNmY7JA1M1lPPrWJbMnQt3cu3fIZR7Ow=";
+    hash = "sha256-/CSpaCYfTl7pgIMEc7W2jbJ4K4yAoUZRUUW349/u/G0=";
   };
 
   licenseFile = fetchurl {

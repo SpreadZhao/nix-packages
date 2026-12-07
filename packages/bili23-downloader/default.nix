@@ -29,15 +29,15 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "bili23-downloader";
-  version = "2.20.0";
+  version = "2.22.1";
 
   src = fetchurl {
     url = "https://github.com/ScottSloan/Bili23-Downloader/releases/download/v${finalAttrs.version}/Bili23-Downloader_${finalAttrs.version}_linux_amd64_portable.tar.gz";
-    hash = "sha256-ZfjcVoX8JPMVsbamXgqJzsZq6lCGCV7QpImnu1Z/xp8=";
+    hash = "sha256-0olRJdJRcYpHwsDHg6DKWT6wcAamLnaF6SXtoZyJvRI=";
   };
 
   # The portable release embeds its icons in Qt resources. Fetch the desktop
-  # icon from the matching upstream tag instead of the removed script path.
+  # icon from the matching upstream tag.
   desktopIcon = fetchurl {
     url = "https://raw.githubusercontent.com/ScottSloan/Bili23-Downloader/v${finalAttrs.version}/assets/app.svg";
     hash = "sha256-fsvds5q/pZd0rpEx1mz1xyQ2tk4H6g1fwnl63K80nnk=";

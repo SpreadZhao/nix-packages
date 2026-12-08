@@ -12,6 +12,7 @@ with fixed hashes; binaries are not redistributed here.
 | Attribute | Version | Upstream |
 | --- | --- | --- |
 | `bili23-downloader` | 2.22.1 | [ScottSloan/Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) |
+| `clash-verge-rev` | 2.5.10 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) |
 | `feilian` | 3.3.24 | [FeiLian official download](https://docs.volcengine.com/docs/feilian/download-client?lang=zh) |
 | `micyou-cli` | 2.2.3 | [MicYou-Dev/MicYou](https://github.com/MicYou-Dev/MicYou) |
 | `nyxt` | 5.1.0 | [atlas-engineer/nyxt](https://github.com/atlas-engineer/nyxt) |

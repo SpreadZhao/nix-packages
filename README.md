@@ -132,11 +132,9 @@ nixfmt flake.nix packages/bili23-downloader/default.nix
 git diff --check
 ```
 
-Entering `nix develop --no-write-lock-file "path:$PWD"` uses
-[NAW](https://github.com/SpreadZhao/NAW) to generate `AGENTS.md` from
-`repoWorkspace.instructions` in `flake.nix` without installing agent skill
-directories. Edit `flake.nix` rather than `AGENTS.md`; Git ignores both
-`AGENTS.md` and `.naw/`, and the `workspace` flake check builds the NAW output.
+On shell entry, [NAW](https://github.com/SpreadZhao/NAW) links `AGENTS.md`
+to the file declared by `links."AGENTS.md"` in `flake.nix`. Edit the text in
+`flake.nix` and reload the shell. The `workspace` flake check builds the bundle.
 
 Keep temporary validation scripts, fixtures, caches and logs outside this
 checkout, set `PYTHONDONTWRITEBYTECODE=1` when running Python, and remove

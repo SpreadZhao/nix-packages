@@ -19,11 +19,11 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "opentypeless";
-  version = "1.1.95";
+  version = "1.1.99";
 
   src = fetchurl {
     url = "https://github.com/tover0314-w/opentypeless/releases/download/v${finalAttrs.version}/OpenTypeless_${finalAttrs.version}_amd64.deb";
-    hash = "sha256-H+bP80GmOwfWQtVeGLI41xIRLFOC0eklvV5i0TUw0cU=";
+    hash = "sha256-KOLJJj0UkmapzjgwuyhuknEB4gLHzkjpc7fEZyoR4os=";
   };
 
   nativeBuildInputs = [

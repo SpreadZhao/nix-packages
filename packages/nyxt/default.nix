@@ -6,15 +6,16 @@
 
 let
   pname = "nyxt";
-  version = "5.1.0";
+  version = "5.2.0";
   src = fetchurl {
     url = "https://github.com/atlas-engineer/nyxt/releases/download/${version}/Nyxt-${version}-x86_64.AppImage";
-    hash = "sha256-BQE58BAUXgnwMY45t0sWlFfoahtw5OWdnIuTcOjsIkg=";
+    hash = "sha256-CO/FD01hFWH/jYohEiAZ75Fp+vVaKTWg4vApI8EqX+Q=";
   };
   contents = appimageTools.extract { inherit pname version src; };
 in
 appimageTools.wrapType2 {
   inherit pname version src;
+  extraPkgs = pkgs: [ pkgs.libffi ];
 
   extraInstallCommands = ''
     install -Dm644 ${contents}/nyxt.desktop "$out/share/applications/nyxt.desktop"

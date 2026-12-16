@@ -16,11 +16,11 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "clash-verge-rev";
-  version = "2.5.10";
+  version = "2.6.0";
 
   src = fetchurl {
     url = "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v${finalAttrs.version}/Clash.Verge_${finalAttrs.version}_amd64.deb";
-    hash = "sha256-rdhWSBG6TSMF2kQyiNI6JsXtGWdLZ2oLtYuZ7E99E88=";
+    hash = "sha256-Cy93q7sf0MS7+QabXKpTfkP8eFERddp/v8bebePUbm0=";
   };
 
   nativeBuildInputs = [

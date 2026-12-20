@@ -15,6 +15,7 @@ let
 in
 appimageTools.wrapType2 {
   inherit pname version src;
+  dieWithParent = false;
   extraPkgs = pkgs: [ pkgs.libffi ];
 
   extraInstallCommands = ''

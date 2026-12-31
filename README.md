@@ -13,9 +13,9 @@ with fixed hashes; binaries are not redistributed here.
 | --- | --- | --- |
 | `bili23-downloader` | 2.22.1 | [ScottSloan/Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) |
 | `clash-verge-rev` | 2.6.0 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) |
-| `feilian` | 3.4.11 | [FeiLian official download](https://docs.volcengine.com/docs/feilian/download-client?lang=zh) |
-| `micyou-cli` | 2.2.3 | [MicYou-Dev/MicYou](https://github.com/MicYou-Dev/MicYou) |
-| `nyxt` | 5.3.3 | [atlas-engineer/nyxt](https://github.com/atlas-engineer/nyxt) |
+| `feilian` | 3.4.12 | [FeiLian official download](https://docs.volcengine.com/docs/feilian/download-client?lang=zh) |
+| `micyou-cli` | 2.3.0 | [MicYou-Dev/MicYou](https://github.com/MicYou-Dev/MicYou) |
+| `nyxt` | 5.4.0 | [atlas-engineer/nyxt](https://github.com/atlas-engineer/nyxt) |
 | `psst-auth` | 0.2.0 (2026-06-22 snapshot) | [phisch/psst](https://github.com/phisch/psst) |
 | `shmooz` | 0.3.0 | [chmouel/shmooz](https://github.com/chmouel/shmooz) |
 
@@ -77,9 +77,9 @@ To upgrade FeiLian, update the version, Linux AMD64 deb URL and download hash in
 
 `micyou-cli` installs the upstream command-line server, the ALSA configuration
 for PipeWire, and the tools for Android USB connections. The upstream Linux
-binary requires glibc 2.43 or later.
+binary requires glibc 2.35 or later.
 
-Install the matching [Android APK](https://github.com/MicYou-Dev/MicYou/releases/download/v2.2.3/MicYou-Android-2.2.3.apk)
+Install the matching [Android APK](https://github.com/MicYou-Dev/MicYou/releases/download/v2.3.0/MicYou-Android-2.3.0.apk)
 on the phone, then use either transport:
 
 ```bash

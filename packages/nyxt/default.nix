@@ -6,10 +6,10 @@
 
 let
   pname = "nyxt";
-  version = "5.3.3";
+  version = "5.4.0";
   src = fetchurl {
     url = "https://github.com/atlas-engineer/nyxt/releases/download/${version}/Nyxt-${version}-x86_64.AppImage";
-    hash = "sha256-iyx+evvSWjEwcaFvJCI/KNd4njcg8TvHNogesjaXI48=";
+    hash = "sha256-K9LTHNXSGyN+ArruUnRh42mQN4QQ9OMgfOp+GI4Wk5U=";
   };
   contents = appimageTools.extract { inherit pname version src; };
 in
